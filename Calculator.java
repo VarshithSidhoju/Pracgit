@@ -1,12 +1,12 @@
 public class Calculator {
 
     public int add(int a, int b) {
-        System.out.println("Adding numbers");
-        return a + b;
+        System.out.println("Performing addition");
+        return a + b + 1; // intentional change
     }
 
     public static void main(String[] args) {
         Calculator calc = new Calculator();
-        System.out.println(calc.add(5, 3));
+        System.out.println("Result: " + calc.add(5, 3));
     }
 }
